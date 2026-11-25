@@ -25,12 +25,47 @@
             </div>
         </div>
 
-        <h1>✨ Profile ✨</h1>
+        <div class="profile-center-group">
+            <div class="profile-picker-left">
+                <button type="button" id="avatar-btn" class="header-avatar-btn" title="Choose avatar">
+                    <img id="current-avatar" src="images/black_cat_avatar.png" alt="Black cat avatar">
+                </button>
 
-        <!-- <a href="profile.html" class="profile-btn">Profile</a> -->
+                <div id="avatar-menu" class="avatar-dropdown">
+                    <button type="button" class="avatar-choice" onclick="changeAvatar('images/black_cat_avatar.png', 'Black cat avatar')">
+                        <img src="images/black_cat_avatar.png" alt="Black cat avatar">
+                    </button>
+                    <button type="button" class="avatar-choice" onclick="changeAvatar('images/totoro_avatar.png', 'Totoro avatar')">
+                        <img src="images/totoro_avatar.png" alt="Totoro avatar">
+                    </button>
+                    <button type="button" class="avatar-choice" onclick="changeAvatar('images/mecha_avatar.png', 'Mecha avatar')">
+                        <img src="images/mecha_avatar.png" alt="Mecha avatar">
+                    </button>
+                </div>
+            </div>
 
-        
+            <h1>✨ Profile ✨</h1>
+        </div>
+
+        <span class="header-spacer" aria-hidden="true"></span> 
+
     </header>
+
+    <script>
+        const avatarBtn = document.getElementById('avatar-btn');
+        const avatarMenu = document.getElementById('avatar-menu');
+        const currentAvatar = document.getElementById('current-avatar');
+
+        avatarBtn.addEventListener('click', function () {
+            avatarMenu.classList.toggle('show');
+        });
+
+        function changeAvatar(src, alt) {
+            currentAvatar.src = src;
+            currentAvatar.alt = alt;
+            avatarMenu.classList.remove('show');
+        }
+    </script>
 
 </body>
 </html>
