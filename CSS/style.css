@@ -30,7 +30,7 @@ body.home-page {
 }
 
 /* web accessibilty for dyselxia */
-body.home-page, body.about-page, body.shop-page, body.calendar-page, body.community-page, body.profile-page {
+body.home-page, body.contact-page, body.about-page, body.shop-page, body.calendar-page, body.community-page, body.profile-page {
     font-family: Arial, Verdana, sans-serif; /* Clean, highly readable sans-serif fonts */
     font-size: 16px;                         /* Use larger based font for easier readability  */
     text-align: left;                        /* Avoids uneven spacing from justified text */
@@ -38,7 +38,7 @@ body.home-page, body.about-page, body.shop-page, body.calendar-page, body.commun
 }
 
 /* standardize the background color for these pages */
-body.about-page, body.calendar-page, body.community-page, body.profile-page {
+body.about-page, body.contact-page, body.calendar-page, body.community-page, body.profile-page {
     background-color: #D5E8E6;
     color: #1a1a2e;
 } 
@@ -353,6 +353,114 @@ body.about-page, body.calendar-page, body.community-page, body.profile-page {
     display: block;
 } */
 
+
+/* ------------------------------------------------------------------------------------------------------------ */
+/*Under contact.html*/
+
+.contact-container{
+    max-width: 520px;
+    width: 88%;
+    margin: 45px auto; /*keep the form in the center*/
+    padding: 36px 40px;
+    background-color: #FFF3E3;
+    color: #2F3272;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 10px 30px rgba(26, 26, 46, 0.15);
+    box-sizing: border-box;
+
+}
+
+/* Centered heading and subtitle inside the card */
+.contact-container h2 {
+    margin: 0 0 8px 0;
+    font-size: 26px;
+    text-align: center;
+    color: #2F3272;
+}
+
+.contact-msg {
+    margin: 0 0 28px 0;
+    text-align: center;
+    font-size: 15px;
+    color: #4a4e8a;
+}
+
+/* Spacing between each stacked field */
+.form-field {
+    margin-bottom: 20px;
+}
+
+/* Force label to sit cleanly above the input box */
+.form-field label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #2F3272;
+}
+
+/* Sleek, full-width inputs, dropdown, and textarea */
+.form-field input,
+.form-field select,
+.form-field textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 15px;
+    font-family: Arial, Verdana, sans-serif;
+    color: #1a1a2e;
+    background-color: #ffffff;
+    border: 1.5px solid #c7c8ff;
+    border-radius: 10px;
+    box-sizing: border-box; /* Keeps padding inside the 100% width */
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Soft coral glow when the user clicks into a field */
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: #FF7171;
+    box-shadow: 0 0 0 3px rgba(255, 113, 113, 0.2);
+}
+
+/* Full-width Submit button matching your site theme */
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #2F3272;
+    color: #FFF3E3;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.submit-btn:hover {
+    background-color: #FF7171;
+}
+
+/* Validation feedback messages */
+.form-feedback {
+    margin-bottom: 14px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.form-feedback.error {
+    color: #d62828;
+}
+
+.form-feedback.success {
+    color: #2b9348;
+}
+
 /* ------------------------------------------------------------------------------------------------------------ */
 /*Under shop.html*/
 
@@ -496,38 +604,3 @@ body.shop-page.no-overlay {
         max-width: 800px;
     }
 }
-
-
-
-/* adding the bitCount ink font to h1
-
-h1{
-    text-align: center;
-    font-family: 'Bitcount Ink', sans-serif;
-    font-size: 50px;
-    text-shadow: 2px 2px 2px #FFCC4D;
-}
-
-body.home-page {
-    background-color: #2F578A;
-    
-}
-
-body.about-page {
-    background-color: #232F72;
-}
-
-.dropdown {
-    position: absolute;
-    display: 20px;
-}
-
-/* simple hamburger menu button */
-/* .dropdown button {
-    background-color: #121358;
-    color: white;
-    padding: 16px;
-    font-size: 16px;
-    border: none;
-    cursor: pointer;
-}    */

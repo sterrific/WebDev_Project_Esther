@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- link the CSS style -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <title>Contact</title>
+    
+</head>
+
+
+<body class="contact-page">
+
+    <!-- Same Navigation Bar as Index Page -->
+    <header class="header">
+
+        <div class="dropdown">
+            <button class="dropdown-button">☰</button>
+            <div class="dropdown-content">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="community.html">Community/Forum</a>
+                <a href="calendar.html">Calendar/Event</a>
+                <a href="shop.html">Shop</a>
+            </div>
+        </div>
+
+        <h1>✨ Contact ✨</h1>
+
+        <a href="profile.html" class="profile-btn">Profile</a>
+
+    
+    </header>
+
+    <!-- form container -->
+    <main class = "contact-container">
+        <h2> Questions? Get in touch with us! 🌸</h2>
+        <p class="contact-msg"> Fill up the form below to send us a message </p>
+
+        <form name = "contacts" novalidate>
+
+            <!-- field required: full name, email address, preferred contact method, message -->
+            <div class="form-field">
+                <label for="full-name"> Full Name </label>
+                <input  
+                    type = "text"
+                    id="full-name"
+                    name="fullName"
+                    placeholder="John Doe"
+                    required
+                    minlength="2">
+            
+            </div>
+
+            <div class="form-field">
+                <label for="email"> Email Address </label>
+                <input  
+                    type = "email"
+                    id="email"
+                    name="email"
+                    placeholder="You@example.com"
+                    required>
+                
+            </div>
+
+            <div class="form-field">
+                <label for="contact-method"> Preferred Contact Method </label> 
+                <select id="contact-method" name="contactMethod" required>
+                    <option value="">-- Please choose an option --</option>
+                    <option value="email">📧 Email</option>
+                    <option value="phone">📱Phone</option>
+                    <option value="none">None (Don't spam me 😖) </option>
+                </select>
+                
+            </div>
+
+            <div class="form-field">
+                <label for="message"> Your Message </label>
+                <textarea  
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Your Message"
+                    required
+                    minlength="10"></textarea>
+                
+            </div>
+
+            <!-- Validation feedback message area -->
+            <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="submit-btn">Send Message✨</button>
+
+
+        </form>
+    </main>
+    
+    <!-- link to js -->
+    <script src="main.js"></script>
+
+</body>
+</html>
